@@ -1,7 +1,15 @@
 {
   "site": "NeuroAI Radar",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "weeks": [
+    {
+      "id": "2026-W48",
+      "title": "具身智能、认知地图、世界模型",
+      "from_date": "2026-11-23",
+      "to_date": "2026-11-29",
+      "count": 25,
+      "curation": "文献自动索引"
+    },
     {
       "id": "2026-W47",
       "title": "记忆重现时，大脑保留了什么？",
